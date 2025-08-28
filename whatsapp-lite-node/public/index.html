@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>WhatsApp Lite</title>
+    <link rel="stylesheet" href="/styles.css"/>
+  </head>
+  <body>
+    <div id="app">
+      <div class="left">
+        <div class="auth">
+          <h2>Login / Register</h2>
+          <input id="username" placeholder="username"/>
+          <input id="name" placeholder="name (apenas para registrar)"/>
+          <input id="password" placeholder="password" type="password"/>
+          <div class="buttons">
+            <button id="btnRegister">Registrar</button>
+            <button id="btnLogin">Login</button>
+          </div>
+          <div id="me"></div>
+        </div>
+        <div class="users">
+          <h3>Usuários</h3>
+          <ul id="userList"></ul>
+        </div>
+      </div>
+      <div class="right">
+        <div id="chatHeader">Selecione um usuário</div>
+        <div id="messages"></div>
+        <div id="composer">
+          <input id="messageInput" placeholder="Digite uma mensagem..." disabled />
+          <button id="sendBtn" disabled>Enviar</button>
+        </div>
+        <div id="typing"></div>
+      </div>
+    </div>
+    <!-- Socket.IO client (CDN) -->
+    <script src="https://cdn.socket.io/4.7.5/socket.io.min.js" integrity="sha384-+i4hCMwXzT/ytAHFduEw5u8ZzOe9u47QCO+Xc2/SWunG4D2Lw4cMH+qX6bw9i6KJ" crossorigin="anonymous"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>
